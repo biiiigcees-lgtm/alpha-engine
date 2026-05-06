@@ -1,0 +1,12 @@
+{
+  "name": "alpha-engine",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "bash scripts/dev.sh",
+    "build": "pnpm -r build"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

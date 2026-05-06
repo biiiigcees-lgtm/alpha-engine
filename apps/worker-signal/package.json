@@ -1,0 +1,19 @@
+{
+  "name": "@alpha/worker-signal",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@alpha/contracts": "workspace:*",
+    "@alpha/redis": "workspace:*",
+    "@alpha/core": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "^4.15.0",
+    "typescript": "^5.5.0",
+    "@types/node": "^20.14.0"
+  }
+}
